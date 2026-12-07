@@ -7,7 +7,8 @@ int puzzleDay1(vector<int>& puzzleInput){
     for(int i: puzzleInput) map1[i]++; //step 2
     vector<pair<int,int>> res;
     for(auto& pair:map1) res.push_back(make_pair(pair.second,pair.first)) ;           
-    sort(res.begin(), res.end(), greater<pair<int,int>>()); //descending order
+    //sort(res.begin(), res.end(), greater<pair<int,int>>()); //descending order part1
+    sort(res.begin(), res.end()); //ascending order part 2
 
     vector<int> top3;
     for(int j=0;j<3;j++) top3.push_back(res[j].second);
